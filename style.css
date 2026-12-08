@@ -1,0 +1,336 @@
+/* ============================================================
+   C Language · Deep Dive — stylesheet
+   Extracted from the original HTML to keep the exact same look.
+   ============================================================ */
+
+/* ---------- RESET ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ---------- BASE ---------- */
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.7;
+  color: #222;
+  background: #fafafa;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+a {
+  color: #0a5c99;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- HEADER ---------- */
+.site-header {
+  background: #1e2a38;
+  color: #fff;
+  padding: 1rem 0;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.6rem;
+  letter-spacing: 1px;
+  font-weight: 500;
+}
+
+.logo span {
+  color: #f2b632;
+  font-weight: bold;
+}
+
+.main-nav a {
+  color: #fff;
+  margin-left: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.main-nav a:hover {
+  color: #7fc4ff;
+  text-decoration: none;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  background: #1e2a38;
+  color: #fff;
+  padding: 4.5rem 0;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 2.4rem;
+  margin-bottom: 1rem;
+  letter-spacing: -0.5px;
+}
+
+.hero p {
+  margin-bottom: 1.8rem;
+  font-size: 1.15rem;
+  opacity: 0.9;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.8rem;
+  background: #f2b632;
+  color: #1e2a38;
+  font-weight: bold;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.btn:hover {
+  background: #e0a521;
+  text-decoration: none;
+}
+
+/* ---------- SECTIONS ---------- */
+section {
+  padding: 3.5rem 0;
+}
+
+section h2 {
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid #f2b632;
+  display: inline-block;
+  padding-bottom: 0.3rem;
+  font-size: 1.8rem;
+}
+
+section p {
+  margin-bottom: 1rem;
+  font-size: 1.05rem;
+  color: #333;
+}
+
+/* ---------- ABOUT ---------- */
+.about p {
+  text-align: justify;
+}
+
+.about .highlight {
+  background: #f9f1dc;
+  padding: 1rem 1.5rem;
+  border-left: 4px solid #f2b632;
+  margin: 1.5rem 0;
+  font-style: italic;
+  color: #1e2a38;
+}
+
+/* ---------- CARDS ---------- */
+.services {
+  background: #eef2f5;
+}
+
+.card-grid {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.card {
+  background: #fff;
+  padding: 1.5rem;
+  flex: 1 1 250px;
+  border: 1px solid #d6dde3;
+  border-radius: 6px;
+  transition: box-shadow 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.card h3 {
+  margin-bottom: 0.6rem;
+  color: #1e2a38;
+  font-size: 1.2rem;
+}
+
+.card p {
+  font-size: 0.97rem;
+  margin-bottom: 0;
+}
+
+.card code {
+  background: #f0f3f7;
+  padding: 0.2rem 0.4rem;
+  border-radius: 3px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+}
+
+/* ---------- CODE BLOCK ---------- */
+.code-example {
+  background: #1e2a38;
+  color: #e0e6ed;
+  padding: 1.5rem;
+  border-radius: 6px;
+  margin-top: 1.8rem;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  overflow-x: auto;
+  white-space: pre;
+}
+
+.code-example .comment {
+  color: #8ba4b8;
+}
+
+.code-example .keyword {
+  color: #f2b632;
+}
+
+.code-example .string {
+  color: #a8d08d;
+}
+
+.code-example .number {
+  color: #f5b7b1;
+}
+
+/* ---------- TIMELINE / HISTORY ---------- */
+.history {
+  background: #fff;
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  margin-top: 1.8rem;
+}
+
+.timeline-item {
+  display: flex;
+  gap: 1.5rem;
+  align-items: baseline;
+  padding-bottom: 1rem;
+  border-bottom: 1px dashed #d6dde3;
+}
+
+.timeline-item:last-child {
+  border-bottom: none;
+}
+
+.timeline-year {
+  font-weight: bold;
+  color: #1e2a38;
+  background: #f2b632;
+  padding: 0.2rem 0.8rem;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  min-width: 80px;
+  text-align: center;
+}
+
+.timeline-desc {
+  font-size: 1rem;
+  color: #333;
+}
+
+/* ---------- USE CASES ---------- */
+.use-cases {
+  background: #eef2f5;
+}
+
+.use-case-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  list-style: none;
+}
+
+.use-case-list li {
+  background: #fff;
+  border: 1px solid #d6dde3;
+  padding: 0.8rem 1.2rem;
+  border-radius: 30px;
+  font-size: 0.95rem;
+  color: #1e2a38;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.use-case-list li::before {
+  content: "▪";
+  color: #f2b632;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* ---------- CONTACT ---------- */
+.contact p {
+  margin-top: 0.8rem;
+  font-size: 1.05rem;
+}
+
+/* ---------- FOOTER ---------- */
+.site-footer {
+  background: #1e2a38;
+  color: #cfd8e0;
+  text-align: center;
+  padding: 1.8rem 0;
+  font-size: 0.9rem;
+}
+
+.site-footer a {
+  color: #7fc4ff;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 600px) {
+  .header-inner {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .main-nav a {
+    margin: 0 0.75rem;
+  }
+
+  .hero {
+    padding: 3rem 0;
+  }
+
+  .hero h2 {
+    font-size: 1.8rem;
+  }
+
+  .timeline-item {
+    flex-direction: column;
+    gap: 0.3rem;
+    align-items: flex-start;
+  }
+
+  .timeline-year {
+    min-width: auto;
+  }
+}
