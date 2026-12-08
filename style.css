@@ -10,6 +10,30 @@
   box-sizing: border-box;
 }
 
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* apply to hero content */
+.hero h2 {
+  animation: fadeUp 0.8s ease-out both;
+}
+
+.hero p {
+  animation: fadeUp 0.8s ease-out 0.2s both;   /* 0.2s delay */
+}
+
+.hero .btn {
+  animation: fadeUp 0.8s ease-out 0.4s both;   /* 0.4s delay */
+}
+
 /* ---------- BASE ---------- */
 body {
   font-family: Georgia, "Times New Roman", serif;
@@ -285,7 +309,24 @@ section p {
   font-weight: bold;
   font-size: 1.2rem;
 }
+.carousel {
+  display: flex;
+  gap: 2rem;
+  overflow-x: auto;              
+  scroll-snap-type: x mandatory; 
+  scroll-behavior: smooth;       
+  border-radius: 6px;
+  margin-top: 1.5rem;
+}
 
+.carousel img {
+  flex: 0 0 100%;                
+  scroll-snap-align: center;     
+  width: 90%;
+  height: 370px;
+  object-fit: cover;             
+  border-radius: 16px;
+}
 /* ---------- CONTACT ---------- */
 .contact p {
   margin-top: 0.8rem;
